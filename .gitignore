@@ -1,3 +1,12 @@
- .idea/
- sql_Test.py
  __pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+
+# Local debugging tools
+local_tools/
+
+# Local backup files
+data/*backup*.csv
+data/ausgaben_repaired.csv
